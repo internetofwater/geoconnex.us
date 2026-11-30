@@ -1,0 +1,2 @@
+id,target
+https://geoconnex.us/ref/ecoregions/level_3/([^/]+)$,https://reference.geoconnex.us/collections/ecoregions/level_3/$1
