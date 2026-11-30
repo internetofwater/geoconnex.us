@@ -3,7 +3,7 @@
     "dataset_name": "EPA Level 3 Ecoregions",
     "dataset_description": "Contains regions published by the U.S. Environmental Protection Agency that delineate areas of general similarity in ecosystems and in the type, quality, and quantity of environmental resources. Ecoregions are published at four nested levels of increasing detail. Level III subdivides them into roughly 100 regions across the United States, a scale that is commonly used for state and regional environmental assessment, modeling, monitoring, and resource management.",
     "dataset_has_html_landing_pages": true,
-    "add_associated_mainstems": true,
+    "add_associated_mainstems": false,
     "add_s2": false,
     "source_code_link": "https://github.com/internetofwater/ref_ecoregions",
     "dataset_documentation_link": "https://www.epa.gov/eco-research/ecoregions-north-america",
