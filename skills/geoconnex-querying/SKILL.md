@@ -81,7 +81,7 @@ PREFIX gsp: <http://www.opengis.net/ont/geosparql#>
 SELECT DISTINCT ?monitoringLocation ?wkt
 WHERE {
 # Specify your desired mainstem 
-VALUES ?mainstem { <https://geoconnex.us/ref/mainstems/35394> }
+VALUES ?mainstem { <https://geoconnex.us/ref/mainstems/1423796> }
 
 # Get monitoring locations along the mainstem
 ?monitoringLocation hyf:referencedPosition/hyf:HY_IndirectPosition/hyf:linearElement ?mainstem ;
